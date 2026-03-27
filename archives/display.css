@@ -1,0 +1,47 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+nav {
+  background-color: rgb(2, 60, 65);
+  color: white;
+  padding: 1.2rem 3rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navlinks {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+}
+
+a {
+  text-decoration: none;
+  color: white;
+  font-size: 12px;
+}
+
+.faq-icon {
+  color: white;
+}
+
+#faq-link {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
